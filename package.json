@@ -7,7 +7,6 @@
   "devDependencies": {
     "@biomejs/biome": "2.6.10",
     "@cubing/dev-config": "^0.12.4",
-    "bun-dx": "^0.2.0",
     "typescript": "^7.0.2"
   },
   "patchedDependencies": {

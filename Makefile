@@ -48,12 +48,12 @@ reset: clean
 
 .PHONY: lint
 lint: setup
-	bun x -- bun-dx --package @biomejs/biome biome -- check
-	bun x -- bun-dx --package typescript tsc -- --project .
+	bun x --no-install -- biome check
+	bun x --no-install -- tsc --project ./tsconfig.json
 
 .PHONY: format
 format: setup
-	bun x -- bun-dx --package @biomejs/biome biome -- check --write
+	bun x --no-install -- biome check --write
 
 .PHONY: check-versions
 check-versions:

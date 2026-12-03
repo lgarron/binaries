@@ -7,7 +7,7 @@ import { PrintableShellCommand } from "printable-shell-command";
 import { recordVersion } from "./record-version";
 
 const TEMP_DIR_ROOT = new Path("./.temp/");
-const DESTINATION_DIR = new Path("./linux-x64/");
+const DESTINATION_DIR = new Path("./linux-arm64/");
 
 type Releases = {
   assets: [
@@ -40,7 +40,7 @@ export async function fromGitHubRelease(options: {
     for (const asset of data[0].assets) {
       if (
         (asset.name.includes("linux") && asset.name.includes("x86_64")) ||
-        asset.name.includes("amd64")
+        asset.name.includes("arm64")
       ) {
         console.log(`Downloading: ${asset.browser_download_url}`);
         await TAR_XZ_PATH.write(fetch(asset.browser_download_url));

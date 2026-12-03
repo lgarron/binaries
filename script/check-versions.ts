@@ -18,15 +18,15 @@ async function checkVersion(key: string, shellPromise: $.ShellPromise) {
   }
 }
 
-await checkVersion("bun", $`./linux-x64/bun --version`);
-await checkVersion("fish", $`./linux-x64/fish --version`);
-await checkVersion("mak", $`./linux-x64/mak --version`);
-await checkVersion("repo", $`./linux-x64/repo --version`);
-await checkVersion("toml2json", $`./linux-x64/toml2json --version`);
-await checkVersion("cargo-bump", $`./linux-x64/cargo-bump --version`);
+await checkVersion("bun", $`./linux-arm64/bun --version`);
+await checkVersion("fish", $`./linux-arm64/fish --version`);
+await checkVersion("mak", $`./linux-arm64/mak --version`);
+await checkVersion("repo", $`./linux-arm64/repo --version`);
+await checkVersion("toml2json", $`./linux-arm64/toml2json --version`);
+await checkVersion("cargo-bump", $`./linux-arm64/cargo-bump --version`);
 
 await import("./install-gg-libs");
-await checkVersion("gg", $`./linux-x64/gg --version`);
+await checkVersion("gg", $`./linux-arm64/gg --version`);
 
 exit(exitCode);
 

@@ -8,8 +8,8 @@ const { sha } = await (
 ).json();
 
 for (const fileName of ["git-abandon", "git-freeze", "git-thaw"]) {
-  await $`curl "https://raw.githubusercontent.com/lgarron/git-freeze/${sha}/bin/${fileName}" --output ./linux-x64/${fileName}`;
-  await $`chmod +x ./linux-x64/${fileName}`;
+  await $`curl "https://raw.githubusercontent.com/lgarron/git-freeze/${sha}/bin/${fileName}" --output ./linux-arm64/${fileName}`;
+  await $`chmod +x ./linux-arm64/${fileName}`;
 }
 
 await recordVersion("git-freeze", sha);

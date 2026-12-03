@@ -16,6 +16,7 @@ await mkdir(TEMP_DIR_BUN, { recursive: true });
 await $`curl --output ${TGZ_PATH} ${tarballURL}`;
 
 await $`tar -xzvf ${TGZ_PATH} -C ${TEMP_DIR_BUN}`;
+await $`mkdir -p ./linux-arm64/`;
 await $`mv ${join(TEMP_DIR_BUN, "package/bin/bun")} ./linux-arm64/bun`;
 
 await rm(TEMP_DIR_BUN, { force: true, recursive: true });

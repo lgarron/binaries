@@ -4,6 +4,7 @@ import { $ } from "bun";
 import { recordVersion } from "./lib/record-version";
 
 await $`cargo install --force --target-dir ./.temp/repo/ repo toml2json cargo-bump`;
+await $`mkdir -p ./linux-arm64/`;
 await $`cp ./.temp/repo/release/repo ./linux-arm64/repo`;
 await $`cp ./.temp/repo/release/toml2json ./linux-arm64/toml2json`;
 await $`cp ./.temp/repo/release/cargo-bump ./linux-arm64/cargo-bump`;

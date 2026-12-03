@@ -5,7 +5,7 @@ import { recordVersion } from "./lib/record-version";
 
 await import("./install-gg-libs");
 
-await $`cargo install --locked --root ./.temp/gg/ gg-cli`;
+await $`cargo install --force --locked --root ./.temp/gg/ gg-cli`;
 await $`mkdir -p ./linux-arm64/`;
 await $`cp ./.temp/gg/bin/gg ./linux-arm64/gg`;
 

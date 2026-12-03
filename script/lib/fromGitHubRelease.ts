@@ -38,10 +38,7 @@ export async function fromGitHubRelease(options: {
 
   await (async () => {
     for (const asset of data[0].assets) {
-      if (
-        (asset.name.includes("linux") && asset.name.includes("x86_64")) ||
-        asset.name.includes("arm64")
-      ) {
+      if (asset.name.includes("linux") && asset.name.includes("aarch64")) {
         console.log(`Downloading: ${asset.browser_download_url}`);
         await TAR_XZ_PATH.write(fetch(asset.browser_download_url));
         return;

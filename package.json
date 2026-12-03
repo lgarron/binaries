@@ -10,6 +10,6 @@
     "typescript": "^7.0.2"
   },
   "patchedDependencies": {
-    "undici-types@7.16.0": "patches/undici-types@7.16.0.patch"
+    "undici-types@8.9.0": "patches/undici-types@8.9.0.patch"
   }
 }
